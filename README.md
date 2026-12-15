@@ -1,5 +1,10 @@
 # FreeWeenyNode
 
+> ⚠️ **2026-12-15 实测：weeny.cloud 免费名额已满，2768 人排队，放量时间未定。**
+> 现在注册只能加入免费等待名单（页面底部 Join the free waitlist），领不到服务器，
+> 页面会推 $3/月付费档——**不要为了这个项目付费**。等免费名额放量再部署，
+> 本 README 步骤届时照用。登录只有邮箱验证码，没有 GitHub 登录。
+
 在 [weeny.cloud](https://weeny.cloud) 免费档上部署一个个人专属 VLESS+WS 节点：
 Node 外壳 + 官方 Xray-core 内核，订阅含 v2ray / Clash(mihomo) / sing-box 三种格式。
 
@@ -14,7 +19,7 @@ Node 外壳 + 官方 Xray-core 内核，订阅含 v2ray / Clash(mihomo) / sing-b
 
 ## 部署（三步）
 
-1. 打开 https://weeny.cloud 点 **Start free**，用 GitHub 或邮箱登录，建好服务器。
+1. 打开 https://weeny.cloud 点 **Start free**，用邮箱验证码登录，建好服务器。
    记下服务器就绪时间——7 天试用从那时开始算。
 2. 在自己电脑上装好 Node.js，下载本项目后在项目目录运行：
 
