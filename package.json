@@ -1,0 +1,1 @@
+{"description":"weeny.cloud 免费档 VLESS+WS 个人节点:Node 外壳 + 官方 Xray-core 内核","engines":{"node":">=18"},"main":"server.js","name":"free-weeny-node","scripts":{"postinstall":"node scripts/download-xray.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
